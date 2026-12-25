@@ -135,3 +135,33 @@ footer{display:grid;grid-template-columns:1fr auto;grid-template-areas:'tools to
 }
 @media(max-width:390px){#tools button{font-size:12px}#tools button svg{display:none}h1{font-size:18px}#banner{font-size:11px}#round{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+h1{white-space:nowrap}
+@media(max-width:450px){
+ header:has([data-a=exit]:not([hidden])){padding:0 7px}
+ header:has([data-a=exit]:not([hidden])) h1{font-size:18px;letter-spacing:0}
+ header:has([data-a=exit]:not([hidden])) nav{gap:4px}
+ header:has([data-a=exit]:not([hidden])) nav button{padding:0 6px}
+}
+@media(max-width:409px){
+ header:has([data-a=exit]:not([hidden])) h1 i{display:none}
+}
+@media(max-width:385px){
+ header:has([data-a=exit]:not([hidden])) nav button{padding:0 3px}
+ header:has([data-a=exit]:not([hidden])) [data-a=room] svg{display:none}
+}
+@media(max-width:350px){
+ header:has([data-a=exit]:not([hidden])) h1{font-size:0;gap:0}
+ header:has([data-a=exit]:not([hidden])) h1 i{display:block;width:23px}
+}
+body{grid-template-columns:minmax(0,1fr)}
+@media(max-width:850px){
+ h1 .art{width:26px}
+ footer{grid-template-columns:minmax(0,1fr) auto;column-gap:0}
+ #actions,#tools{min-width:0}
+}
+@media(max-width:359px){
+ #tools button,#actions button{padding:0 3px;font-size:11px}
+ #actions .status small{display:block}
+ #actions .status{width:30%}
+ .card b{font-size:10px}
+}
